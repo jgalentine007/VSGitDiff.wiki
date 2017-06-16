@@ -2,7 +2,7 @@ Welcome to the VSGitDiff wiki!
 
 Todo:
 
-* Check that SCC provider is set to Git (register/unregister on change?)
+* ~~Check that SCC provider is set to Git (register/unregister on change?)~~
 * Check that file is under source control (dte.SourceControl.IsItemUnderSCC)
 * Add menu item to VS editor window context menu for getting diff of unsaved file changes
 * ~~Add additional Visual Studio versions~~

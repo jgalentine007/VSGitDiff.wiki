@@ -11,3 +11,5 @@ Todo:
 * ~~VSIX package information details~~
 * Submit to extension gallery
 * Support VSIX v3 and compile in VS2017
+* Add autofac containers
+* Unit testing

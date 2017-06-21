@@ -9,7 +9,7 @@ Todo:
 * Add Git.exe wrapper support? -> need options page if so
 * Preloading library and libgit2sharp libraries
 * ~~VSIX package information details~~
-* Submit to extension gallery
-* Support VSIX v3 and compile in VS2017
+* ~~Submit to extension gallery~~
+* ~~Support VSIX v3 and compile in VS2017~~
 * Add autofac containers
 * Unit testing

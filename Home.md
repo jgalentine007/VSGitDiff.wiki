@@ -13,3 +13,4 @@ Todo:
 * ~~Support VSIX v3 and compile in VS2017~~
 * Add autofac containers
 * Unit testing
+* Language localization
